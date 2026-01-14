@@ -87,10 +87,10 @@ Simplicity: The UI and API are intentionally minimal to focus on correctness and
 ## Application Preview
 
 ### Home Page
-![Home Page](./assets/screenshots/home.jpeg)
+![Home Page](assets/screenshots/home.jpeg)
 
 ### Generated Summary
-![Summary Output](./assets/screenshots/summary.jpeg)
+![Summary Output](assets/screenshots/summary.jpeg)
 
 
 Future Improvements
