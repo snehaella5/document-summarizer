@@ -87,11 +87,14 @@ Simplicity: The UI and API are intentionally minimal to focus on correctness and
 ## Application Preview
 
 ### Home Page
-![Home Page](assets/screenshots/home.jpeg)
+![Home Page](https://raw.githubusercontent.com/snehaella5/document-summarizer/main/assets/screenshots/home.jpeg)
 
 ### Generated Summary
-![Summary Output](assets/screenshots/summary.jpeg)
+![Summary Output](https://raw.githubusercontent.com/snehaella5/document-summarizer/main/assets/screenshots/summary.jpeg)
 
+## 🎥 Demo Video
+
+[▶️ Click here to watch the demo video](assets/demo/Video%20Project%203.mp4)
 
 Future Improvements
 
